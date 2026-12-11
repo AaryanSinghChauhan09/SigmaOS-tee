@@ -46,5 +46,5 @@ pub fn tee<R: Read, W: Write>(
     for (_, h) in handles.iter_mut() {
         let _ = h.flush();
     }
-    Ok(ok_files.drain(..).collect())
+    Ok(std::mem::take(&mut ok_files))
 }
