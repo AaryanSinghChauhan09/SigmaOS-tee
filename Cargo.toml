@@ -1,0 +1,23 @@
+[package]
+name = "sigmaos-tee"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "SigmaOS tee — read from stdin and write to files/stdout"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "sigmaos_tee"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "tee"
+path = "src/main.rs"
+
+[dependencies]
+
+[dev-dependencies]
+pretty_assertions = "1.4"
