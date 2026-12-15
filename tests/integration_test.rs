@@ -165,15 +165,21 @@ fn differential_basic_and_options() {
             (&["/dev/full"][..], &b"e\n"[..]),
             (&["-p", "/dev/full"][..], &b"e\n"[..]),
             (&["--output-error=warn", "/dev/full"][..], &b"e\n"[..]),
-            (&["--output-error=warn-nopipe", "/dev/full"][..], &b"e\n"[..]),
+            (
+                &["--output-error=warn-nopipe", "/dev/full"][..],
+                &b"e\n"[..],
+            ),
             (&["--output-error=exit", "/dev/full"][..], &b"e\n"[..]),
-            (&["--output-error=exit-nopipe", "/dev/full"][..], &b"e\n"[..]),
+            (
+                &["--output-error=exit-nopipe", "/dev/full"][..],
+                &b"e\n"[..],
+            ),
         ] {
             cases_vec.push(extra);
         }
     }
     let mut fails = Vec::new();
-    for (ci, (args, input)) in cases.iter().enumerate() {
+    for (ci, (args, input)) in cases_vec.iter().enumerate() {
         // fresh cwd per case so file operands don't collide
         let case_dir = dir.join(format!("c{ci}"));
         let _ = fs::remove_dir_all(&case_dir);

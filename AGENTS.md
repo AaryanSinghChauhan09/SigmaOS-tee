@@ -23,4 +23,6 @@ cargo fmt --check
 
 ## Component notes
 
-- tee(1)-compatible utility
+- tee(1)-compatible utility: faithful port of GNU coreutils tee —
+  permuting getopt "aip" + long options, --output-error[=MODE]
+  argmatch modes, quotef diagnostics, SIGPIPE-death semantics.
