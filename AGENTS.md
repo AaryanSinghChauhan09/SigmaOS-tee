@@ -26,3 +26,7 @@ cargo fmt --check
 - tee(1)-compatible utility: faithful port of GNU coreutils tee —
   permuting getopt "aip" + long options, --output-error[=MODE]
   argmatch modes, quotef diagnostics, SIGPIPE-death semantics.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tee-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
