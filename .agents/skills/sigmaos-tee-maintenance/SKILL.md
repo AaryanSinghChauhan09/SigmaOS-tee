@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tee-maintenance
-description: Maintain SigmaOS-tee (system): tee(1)-compatible utility
+description: "Maintain SigmaOS-tee (system): tee(1)-compatible utility"
 ---
 
 # SigmaOS-tee Maintenance & Parity Skill
