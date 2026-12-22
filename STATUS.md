@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  tee
+- Provides:  `tee`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
